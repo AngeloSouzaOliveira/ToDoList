@@ -18,7 +18,7 @@
         android:id="@+id/taskFragment"
         android:name="br.edu.ifsp.scl.sdm.todolist.view.TaskFragment"
         android:label="fragment_task"
-        tools:layout="@layout/fragment_task" >
+        tools:layout="@layout/fragment_task">
         <argument
             android:name="task"
             app:argType="br.edu.ifsp.scl.sdm.todolist.model.entity.Task"
